@@ -1,80 +1,74 @@
-# Photonics, scientific computing, and research tools
+# Keren Wang (王柯人)
 
-[中文](README.zh-CN.md) · [Website](https://my1ab.fyi/en) · [All repositories](https://github.com/Patr1ck2005?tab=repositories) · [Visual guide](docs/visual-guide.md)
+[中文](README.zh-CN.md) · [Website](https://my1ab.fyi/en) · [Google Scholar](https://scholar.google.com/citations?user=JcM2vQ4AAAAJ&hl=en) · [Visual Guide](docs/visual-guide.md) · [Downloads](docs/downloads.md) · [All Repositories](https://github.com/Patr1ck2005?tab=repositories)
 
-I work across photonics, numerical analysis, scientific visualization, and the tools that connect them. I also build interactive experiments and games.
+Physics undergraduate (Sichuan University, Class of 2027) working at the intersection of **non-Hermitian nanophotonics** and **AI-native scientific research infrastructure**.
 
-[Three-minute captioned tour](docs/demo/research-tools-tour.mp4) · [Verified downloads](docs/downloads.md) · [How the tools fit together](docs/tools-overview.md)
+- **Photonics Research**: 10 published journal papers + 1 accepted **Physical Review Letters** (sole first author, LS20692), with 6 first/co-first-author works across *PRL*, *Nature Communications*, *Opto-Electronic Advances* (Cover), *Laser & Photonics Reviews*, *Nano Letters*, and *ACS Photonics* (plus 7 manuscripts under review).
+- **AI for Science & Research Infrastructure**: Building reproducible infrastructure connecting LLMs, multi-machine compute scheduling, explicit epistemic state tracking, and full-wave physics verification.
 
-![Independently generated synthetic examples of optical fields, analytical branches and data coverage](docs/assets/portfolio-overview.png)
+---
 
-*Synthetic numerical illustrations, generated from the [included source](scripts/render_overview.py). These are mathematical examples, not unpublished research results or algorithm benchmarks.*
+## Featured Work
 
-## Selected work
-
-| Project | What it helps with |
+### 1. AI-Native Research Infrastructure
+| Repository | Focus |
 |---|---|
-| [eigenmode-analysis](https://github.com/Patr1ck2005/eigenmode-analysis) | Organize candidate eigenvalues along paths and grids; retain missing observations and inspect diagnostics. |
-| [plot-workflows](https://github.com/Patr1ck2005/plot-workflows) | Turn numerical arrays into related band, quality-factor, polarization and multi-slice views. |
-| [MyOptics](https://github.com/Patr1ck2005/MyOptics) | Explore optical fields, components and numerical propagation within the documented approximations. |
-| [gds-layout-kit](https://github.com/Patr1ck2005/gds-layout-kit) | Generate parameterized GDS layouts and inspect their geometry. |
-| [EM-Flow](https://github.com/Patr1ck2005/EM-Flow) | Explore electromagnetic-wave simulations through an interactive browser interface; see the repository for upstream attribution. |
-| [Spirefall](https://github.com/Patr1ck2005/spirefall) | A game project with its own playable-build and development status. |
+| [research-state](https://github.com/Patr1ck2005/research-state) | Agent-readable specification for tracking multi-topic research with explicit epistemic status (`author intent`, `verified data`, `agent inference`, `unverified`) and a 5-lens [live Research Atlas demo](https://patr1ck2005.github.io/research-state/demo/). |
+| [rcn](https://github.com/Patr1ck2005/rcn) | **Research Compute Network**: multi-machine compute scheduling, fault recovery, traceable run manifests, and an owner-controlled member client for scientific jobs. |
 
-## A small scientific toolchain
+### 2. Photonics & Scientific Computing Toolchain
+| Repository | Focus |
+|---|---|
+| [eigenmode-analysis](https://github.com/Patr1ck2005/eigenmode-analysis) | Schema-neutral eigenmode path/grid tracking, candidate grouping, polarization analysis, and diagnostics. |
+| [plot-foundation](https://github.com/Patr1ck2005/plot-foundation) & [plot-workflows](https://github.com/Patr1ck2005/plot-workflows) | Reusable publication-grade scientific plotting primitives and analysis-to-figure workflows (bands, Q-factors, polarization, multi-slice views). |
+| [campaign-data](https://github.com/Patr1ck2005/campaign-data) | Inspection, coverage auditing, conflict detection, and merging for parameter-scan datasets. |
+| [gds-layout-kit](https://github.com/Patr1ck2005/gds-layout-kit) & [MyOptics](https://github.com/Patr1ck2005/MyOptics) | Parameterized GDS layout generation/inspection for photonic devices and numerical wave-optics propagation utilities. |
+
+---
+
+## Architecture of the Research Stack
 
 ```mermaid
 flowchart LR
-    A[Independent numerical or synthetic input] --> B[campaign-data: inspect and audit]
-    B --> C[eigenmode-analysis: organize candidates]
-    C --> D[plot-workflows: compose views]
-    D --> E[Figures and reviewable outputs]
-    F[plot-foundation: axes, styles and renderers] --> D
+    A[Physics Problem & Hypotheses] --> B[research-state: epistemic tracking]
+    B --> C[rcn: multi-machine compute scheduling]
+    C --> D[campaign-data & eigenmode-analysis]
+    D --> E[plot-foundation / plot-workflows]
+    E --> F[Verified Figures & Papers]
 ```
 
-This diagram describes the roles of public components. Each project documents its supported versions and actual examples; it is not a claim that every optional integration is already available.
+[How the tools fit together](docs/tools-overview.md) · [Three-minute captioned tour](docs/demo/research-tools-tour.mp4) · [Verified package downloads](docs/downloads.md)
 
-## Project directory
+![Independently generated synthetic examples of optical fields, analytical branches and data coverage](docs/assets/portfolio-overview.png)
 
-**Scientific analysis and visualization**
+*Synthetic numerical illustrations generated from the [included source](scripts/render_overview.py). These are mathematical examples, not unpublished research results or benchmarks. Each public repository independently documents its own scope, license, and verified examples.*
 
-- [eigenmode-analysis](https://github.com/Patr1ck2005/eigenmode-analysis) — path/grid tracking and candidate grouping.
-- [campaign-data](https://github.com/Patr1ck2005/campaign-data) — inspect, audit and organize parameter-scan files.
-- [plot-foundation](https://github.com/Patr1ck2005/plot-foundation) — reusable scientific plotting primitives and explicit export.
-- [plot-workflows](https://github.com/Patr1ck2005/plot-workflows) — reusable analysis-to-figure workflows.
-- [MyOptics](https://github.com/Patr1ck2005/MyOptics) — numerical optics.
-- [gds-layout-kit](https://github.com/Patr1ck2005/gds-layout-kit) — parameterized layout generation.
-- [EM-Flow](https://github.com/Patr1ck2005/EM-Flow) — interactive wave simulation, building on attributed upstream work.
-- [EM-Visulization](https://github.com/Patr1ck2005/EM-Visulization) — electromagnetic visualization; consult the current source-availability note.
+---
 
-**Software and interactive exploration**
+<details>
+<summary><strong>More Repositories (Exploratory AI Experiments, Interactive Demos & Archive)</strong></summary>
 
-- [cs-demo-analyzer](https://github.com/Patr1ck2005/cs-demo-analyzer) — game-demo analysis.
-- [Guandan-Intelligent](https://github.com/Patr1ck2005/Guandan-Intelligent) — card-game rules and decision-making experiments.
-- [Golf-Exploration](https://github.com/Patr1ck2005/Golf-Exploration) — interactive trajectory exploration.
-- [numerical-psychology](https://github.com/Patr1ck2005/numerical-psychology) — phenomenological toy models, not empirical psychology.
-- [Physics-Puzzle](https://github.com/Patr1ck2005/Physics-Puzzle) — physics-based game exploration.
-- [spirefall](https://github.com/Patr1ck2005/spirefall) — a separate game project.
-- [wechat-qq-access](https://github.com/Patr1ck2005/wechat-qq-access) — local messaging access infrastructure and documented authorization boundaries.
-- [wechat-qq-ai-panel](https://github.com/Patr1ck2005/wechat-qq-ai-panel) — a desktop interface for the access layer.
+**Exploratory Multi-Agent Math Verification Experiments** *(AI-driven workflow experiments, not primary research specialization)*
+- [planar-angle-endpoints](https://github.com/Patr1ck2005/planar-angle-endpoints) · [triangle-free-maxcut-stability](https://github.com/Patr1ck2005/triangle-free-maxcut-stability) — experimental multi-agent Lean 4 / exact-integer verification runs.
 
-**Earlier projects and learning**
+**Interactive Physics, Local Tools & Retired Prototypes**
+- [EM-Flow](https://github.com/Patr1ck2005/EM-Flow) · [EM-Visulization](https://github.com/Patr1ck2005/EM-Visulization) — interactive electromagnetic-wave exploration and visual examples.
+- [wechat-qq-access](https://github.com/Patr1ck2005/wechat-qq-access) · [wechat-qq-ai-panel](https://github.com/Patr1ck2005/wechat-qq-ai-panel) — local messaging access layer with explicit authorization boundaries.
+- [clw](https://github.com/Patr1ck2005/clw) — retired Windows agent harness prototype (archived for reference).
+- [spirefall](https://github.com/Patr1ck2005/spirefall) · [Physics-Puzzle](https://github.com/Patr1ck2005/Physics-Puzzle) · [Golf-Exploration](https://github.com/Patr1ck2005/Golf-Exploration) · [Guandan-Intelligent](https://github.com/Patr1ck2005/Guandan-Intelligent) — game and interactive simulation experiments.
 
-- [MyExperimentToolkit](https://github.com/Patr1ck2005/MyExperimentToolkit) — earlier experiment utilities; its repository retains its own licence policy.
-- [FpsMaster-CS](https://github.com/Patr1ck2005/FpsMaster-CS) and [RL-CS](https://github.com/Patr1ck2005/RL-CS) — historical experiments; see their stated purpose and status.
-- [PhotonicTutorials](https://github.com/Patr1ck2005/PhotonicTutorials) — learning materials and source references.
-- [Schoolworks-ComputationalPhysics](https://github.com/Patr1ck2005/Schoolworks-ComputationalPhysics) — coursework and computational exercises.
-- [ModernOpticsDeepDeblur](https://github.com/Patr1ck2005/ModernOpticsDeepDeblur) — project placeholder; not presented as a delivered tool.
+**Earlier Coursework, Experiments & Forks**
+- [MyExperimentToolkit](https://github.com/Patr1ck2005/MyExperimentToolkit) · [cs-demo-analyzer](https://github.com/Patr1ck2005/cs-demo-analyzer) · [numerical-psychology](https://github.com/Patr1ck2005/numerical-psychology) · [PhotonicTutorials](https://github.com/Patr1ck2005/PhotonicTutorials) · [Schoolworks-ComputationalPhysics](https://github.com/Patr1ck2005/Schoolworks-ComputationalPhysics) · [FpsMaster-CS](https://github.com/Patr1ck2005/FpsMaster-CS) · [RL-CS](https://github.com/Patr1ck2005/RL-CS) · [ModernOpticsDeepDeblur](https://github.com/Patr1ck2005/ModernOpticsDeepDeblur) · [ripplegl](https://github.com/Patr1ck2005/ripplegl) · [chaos-battle](https://github.com/Patr1ck2005/chaos-battle).
 
-**Forks and upstream relationships**
+</details>
 
-- [ripplegl](https://github.com/Patr1ck2005/ripplegl) — fork of [pfalstad/ripplegl](https://github.com/pfalstad/ripplegl).
-- [chaos-battle](https://github.com/Patr1ck2005/chaos-battle) — fork of [Aurora-b1t/chaos_battle](https://github.com/Aurora-b1t/chaos_battle).
+---
 
-These links preserve the full public portfolio. Active tools, coursework, historical experiments and forks have different maintenance and licensing conditions; the corresponding repository is authoritative.
+## Contact & Collaboration
 
-## Collaboration
+Open to research collaborations, **AI for Science / Research Infrastructure**, and **photonics / computational optics R&D** opportunities.
 
-I am interested in concrete problems around numerical optics, scientific data analysis, visualization and research software. A useful starting point is a small, shareable input, the result you need, and the conditions under which it should work.
-
-For project-specific feedback, use that project's existing GitHub channels. Background and public work: [my1ab.fyi](https://my1ab.fyi/en).
+- Email: `patrickwkr200555@outlook.com`
+- Website: [my1ab.fyi](https://my1ab.fyi/en)
+- Google Scholar: [Keren Wang](https://scholar.google.com/citations?user=JcM2vQ4AAAAJ&hl=en)
