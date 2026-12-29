@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<title id="t">科研工具链架构</title>
+<desc id="d">research-state / rcn / MyOptics / gds-layout-kit / campaign-data / eigenmode-analysis / plot-foundation / plot-workflows</desc>
+<defs><marker id="up" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5L0 9Z" fill="#C0392B"/></marker><marker id="down" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L11 5.5L0 11Z" fill="#1D5B9B"/></marker></defs>
+<path d="M0.0 176.0L1130.0 176.0" fill="none" stroke="#D1D9E0" stroke-width="1"/>
+<path d="M0.0 300.0L1130.0 300.0" fill="none" stroke="#D1D9E0" stroke-width="1"/>
+<path d="M0.0 484.0L1130.0 484.0" fill="none" stroke="#D1D9E0" stroke-width="1"/>
+<text x="0" y="50" font-size="24" fill="#000000" font-weight="700">全景</text>
+<text x="0" y="74" font-size="16" fill="#59636E">课题各自走到哪一步</text>
+<circle cx="200" cy="42" r="6" fill="#1D5B9B"/>
+<text x="0" y="212" font-size="24" fill="#000000" font-weight="700">算力</text>
+<text x="0" y="236" font-size="16" fill="#59636E">谁的机器，谁做主</text>
+<circle cx="200" cy="204" r="6" fill="#1D5B9B"/>
+<text x="0" y="336" font-size="24" fill="#000000" font-weight="700">物理计算</text>
+<text x="0" y="360" font-size="16" fill="#59636E">物理量 ×</text>
+<text x="0" y="380" font-size="16" fill="#59636E">参数空间</text>
+<circle cx="200" cy="328" r="6" fill="#1D5B9B"/>
+<text x="0" y="520" font-size="24" fill="#000000" font-weight="700">成图</text>
+<text x="0" y="544" font-size="16" fill="#59636E">先定数据维度</text>
+<text x="0" y="564" font-size="16" fill="#59636E">再选可视化视图</text>
+<circle cx="200" cy="512" r="6" fill="#1D5B9B"/>
+<path d="M200.0 54.0L200.0 193.0" fill="none" stroke="#1D5B9B" stroke-width="2.4" marker-end="url(#down)"/>
+<text x="188" y="164" font-size="16" fill="#1D5B9B" text-anchor="end">任务</text>
+<path d="M200.0 216.0L200.0 317.0" fill="none" stroke="#1D5B9B" stroke-width="2.4" marker-end="url(#down)"/>
+<text x="188" y="288" font-size="16" fill="#1D5B9B" text-anchor="end">结果</text>
+<path d="M200.0 340.0L200.0 501.0" fill="none" stroke="#1D5B9B" stroke-width="2.4" marker-end="url(#down)"/>
+<text x="188" y="472" font-size="16" fill="#1D5B9B" text-anchor="end">数组</text>
+<text x="236" y="49" font-size="20" fill="#000000"><tspan font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="600">research-state</tspan><tspan dx="16" font-size="17" fill="#1F2328">大量并发课题的科研全景</tspan></text>
+<ellipse cx="266" cy="98" rx="28.799999999999997" ry="20.4" fill="none" stroke="#1D5B9B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="266" cy="98" rx="19.2" ry="13.6" fill="none" stroke="#1D5B9B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="266" cy="98" rx="9.6" ry="6.8" fill="none" stroke="#1D5B9B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M342.0 108.0L358.0 84.0" fill="none" stroke="#1D5B9B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M342.0 108.0L368.0 106.0" fill="none" stroke="#1D5B9B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358.0 84.0L368.0 106.0" fill="none" stroke="#1D5B9B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M368.0 106.0L388.0 90.0" fill="none" stroke="#1D5B9B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M358.0 84.0L388.0 90.0" fill="none" stroke="#1D5B9B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="342" cy="108" r="5" fill="#1D5B9B"/>
+<circle cx="358" cy="84" r="5" fill="#1D5B9B"/>
+<circle cx="368" cy="106" r="5" fill="#C0392B"/>
+<circle cx="388" cy="90" r="5" fill="#1D5B9B"/>
+<path d="M432.0 86.0L434.1 87.1L436.1 88.2L438.2 89.1L440.3 89.9L442.3 90.5L444.4 91.0L446.5 91.3L448.6 91.3L450.6 91.2L452.7 90.9L454.8 90.4L456.8 89.8L458.9 89.1L461.0 88.3L463.0 87.4L465.1 86.5L467.2 85.6L469.2 84.8L471.3 84.0L473.4 83.4L475.4 82.8L477.5 82.4L479.6 82.2L481.7 82.0L483.7 82.1L485.8 82.2L487.9 82.5L489.9 83.0L492.0 83.5" fill="none" stroke="#1D5B9B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M432.0 102.5L434.1 103.1L436.1 103.5L438.2 103.7L440.3 103.7L442.3 103.4L444.4 103.0L446.5 102.4L448.6 101.7L450.6 100.9L452.7 100.0L454.8 99.0L456.8 98.0L458.9 97.1L461.0 96.2L463.0 95.5L465.1 94.8L467.2 94.3L469.2 93.9L471.3 93.7L473.4 93.7L475.4 93.8L477.5 94.0L479.6 94.4L481.7 94.9L483.7 95.5L485.8 96.2L487.9 96.9L489.9 97.6L492.0 98.3" fill="none" stroke="#1D5B9B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M432.0 115.9L434.1 115.6L436.1 115.1L438.2 114.4L440.3 113.5L442.3 112.6L444.4 111.6L446.5 110.5L448.6 109.5L450.6 108.5L452.7 107.7L454.8 106.9L456.8 106.2L458.9 105.8L461.0 105.4L463.0 105.3L465.1 105.3L467.2 105.5L469.2 105.9L471.3 106.4L473.4 107.0L475.4 107.6L477.5 108.4L479.6 109.2L481.7 109.9L483.7 110.7L485.8 111.4L487.9 112.0L489.9 112.5L492.0 112.9" fill="none" stroke="#1D5B9B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M530.0 84.0L560.0 84.0" fill="none" stroke="#1D5B9B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M546.0 98.0L574.0 98.0" fill="none" stroke="#C0392B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M564.0 112.0L590.0 112.0" fill="none" stroke="#1D5B9B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="636" cy="86" r="4" fill="#1D5B9B"/>
+<circle cx="646" cy="92" r="4" fill="#1D5B9B"/>
+<circle cx="638" cy="98" r="4" fill="#1D5B9B"/>
+<circle cx="670" cy="84" r="4" fill="#1D5B9B"/>
+<circle cx="680" cy="90" r="4" fill="#1D5B9B"/>
+<circle cx="660" cy="110" r="4" fill="#C0392B"/>
+<circle cx="671" cy="114" r="4" fill="#C0392B"/>
+<circle cx="668" cy="104" r="4" fill="#C0392B"/>
+<text x="266" y="142" font-size="16" fill="#59636E" text-anchor="middle">领域地形</text>
+<text x="364" y="142" font-size="16" fill="#59636E" text-anchor="middle">合作网络</text>
+<text x="462" y="142" font-size="16" fill="#59636E" text-anchor="middle">进度河流</text>
+<text x="560" y="142" font-size="16" fill="#59636E" text-anchor="middle">时间轴</text>
+<text x="658" y="142" font-size="16" fill="#59636E" text-anchor="middle">语义地图</text>
+<path d="M768.0 30.0L768.0 146.0" fill="none" stroke="#D1D9E0" stroke-width="1"/>
+<text x="800" y="49" font-size="19" fill="#000000" font-weight="600">规范即软件</text>
+<text x="800" y="80" font-size="17" fill="#1F2328">发布的是规范本身</text>
+<text x="800" y="104" font-size="17" fill="#1F2328">由各自的 Agent 在本地数据上</text>
+<text x="800" y="128" font-size="17" fill="#1F2328">长出定制工具</text>
+<text x="236" y="211" font-size="20" fill="#000000" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="600">rcn</text>
+<text x="236" y="241" font-size="17" fill="#1F2328">课题组成员共享闲置 PC，本机控制权不交出</text>
+<text x="236" y="265" font-size="17" fill="#1F2328">自主预算、暂停排空、容错恢复、结果哈希溯源</text>
+<rect x="800" y="204" width="44" height="29" rx="3" fill="#7FA9D3" stroke="#1D5B9B" stroke-width="1.8"/>
+<path d="M812.0 240.0L832.0 240.0" fill="none" stroke="#1D5B9B" stroke-width="1.8"/>
+<text x="822" y="262" font-size="16" fill="#59636E" text-anchor="middle">运行</text>
+<rect x="866" y="204" width="44" height="29" rx="3" fill="#7FA9D3" stroke="#1D5B9B" stroke-width="1.8"/>
+<path d="M878.0 240.0L898.0 240.0" fill="none" stroke="#1D5B9B" stroke-width="1.8"/>
+<text x="888" y="262" font-size="16" fill="#59636E" text-anchor="middle">运行</text>
+<rect x="932" y="204" width="44" height="29" rx="3" fill="none" stroke="#1D5B9B" stroke-width="1.8"/>
+<path d="M944.0 240.0L964.0 240.0" fill="none" stroke="#1D5B9B" stroke-width="1.8"/>
+<rect x="932" y="222" width="44" height="11" rx="2" fill="#7FA9D3"/>
+<text x="954" y="262" font-size="16" fill="#59636E" text-anchor="middle">排空中</text>
+<rect x="998" y="204" width="44" height="29" rx="3" fill="none" stroke="#59636E" stroke-width="1.8"/>
+<path d="M1010.0 240.0L1030.0 240.0" fill="none" stroke="#59636E" stroke-width="1.8"/>
+<path d="M1016.0 213.0L1016.0 224.0" fill="none" stroke="#C0392B" stroke-width="3.4"/>
+<path d="M1024.0 213.0L1024.0 224.0" fill="none" stroke="#C0392B" stroke-width="3.4"/>
+<text x="1020" y="262" font-size="16" fill="#59636E" text-anchor="middle">暂停</text>
+<rect x="1064" y="204" width="44" height="29" rx="3" fill="none" stroke="#59636E" stroke-width="1.8"/>
+<path d="M1076.0 240.0L1096.0 240.0" fill="none" stroke="#59636E" stroke-width="1.8"/>
+<text x="1086" y="262" font-size="16" fill="#59636E" text-anchor="middle">空闲</text>
+<rect x="262" y="326" width="21" height="21" fill="#7FA9D3"/>
+<rect x="286" y="326" width="21" height="21" fill="#7FA9D3"/>
+<rect x="310" y="326" width="21" height="21" fill="#7FA9D3"/>
+<rect x="334" y="326" width="21" height="21" fill="#7FA9D3"/>
+<rect x="358" y="326" width="21" height="21" fill="#7FA9D3"/>
+<rect x="382" y="326" width="21" height="21" fill="#7FA9D3"/>
+<rect x="262" y="350" width="21" height="21" fill="#7FA9D3"/>
+<rect x="286" y="350" width="21" height="21" fill="#7FA9D3"/>
+<rect x="310" y="350" width="21" height="21" fill="#7FA9D3"/>
+<rect x="334" y="350" width="21" height="21" fill="#E3E6EA"/>
+<rect x="358" y="350" width="21" height="21" fill="#E3E6EA"/>
+<rect x="382" y="350" width="21" height="21" fill="#7FA9D3"/>
+<rect x="262" y="374" width="21" height="21" fill="#7FA9D3"/>
+<rect x="286" y="374" width="21" height="21" fill="#C0392B"/>
+<rect x="310" y="374" width="21" height="21" fill="#7FA9D3"/>
+<rect x="334" y="374" width="21" height="21" fill="#E3E6EA"/>
+<rect x="358" y="374" width="21" height="21" fill="#E3E6EA"/>
+<rect x="382" y="374" width="21" height="21" fill="#7FA9D3"/>
+<rect x="262" y="398" width="21" height="21" fill="#7FA9D3"/>
+<rect x="286" y="398" width="21" height="21" fill="#7FA9D3"/>
+<rect x="310" y="398" width="21" height="21" fill="#7FA9D3"/>
+<rect x="334" y="398" width="21" height="21" fill="#7FA9D3"/>
+<rect x="358" y="398" width="21" height="21" fill="#7FA9D3"/>
+<rect x="382" y="398" width="21" height="21" fill="#7FA9D3"/>
+<text x="333" y="446" font-size="16" fill="#59636E" text-anchor="middle">参数空间</text>
+<text x="0" y="0" font-size="16" fill="#59636E" text-anchor="middle" transform="translate(250 373) rotate(-90)">物理量</text>
+<text x="470" y="338" font-size="20" fill="#000000" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="600">MyOptics</text>
+<text x="470" y="364" font-size="17" fill="#1F2328">CUDA/CuPy GPU 傅里叶光学</text>
+<text x="800" y="338" font-size="20" fill="#000000" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="600">gds-layout-kit</text>
+<text x="800" y="364" font-size="17" fill="#1F2328">参数化 GDSII，导出回读核验</text>
+<text x="470" y="408" font-size="20" fill="#000000" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="600">campaign-data</text>
+<text x="470" y="434" font-size="17" fill="#1F2328">扫参覆盖与网格冲突审计</text>
+<text x="800" y="408" font-size="20" fill="#000000" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="600">eigenmode-analysis</text>
+<text x="800" y="434" font-size="17" fill="#1F2328">复本征模追踪，保留缺失采样</text>
+<text x="236" y="519" font-size="20" fill="#000000"><tspan font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="600">plot-foundation</tspan><tspan dx="10" fill="#59636E">+</tspan><tspan dx="10" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-weight="600">plot-workflows</tspan></text>
+<text x="236" y="549" font-size="17" fill="#1F2328">同一份数据，不用显示插值修饰</text>
+<text x="236" y="573" font-size="17" fill="#1F2328">按终稿栏宽直出期刊视图</text>
+<rect x="800" y="506" width="13" height="13" fill="#7FA9D3"/>
+<rect x="815" y="506" width="13" height="13" fill="#7FA9D3"/>
+<rect x="830" y="506" width="13" height="13" fill="#7FA9D3"/>
+<rect x="845" y="506" width="13" height="13" fill="#7FA9D3"/>
+<rect x="860" y="506" width="13" height="13" fill="#7FA9D3"/>
+<rect x="800" y="521" width="13" height="13" fill="#7FA9D3"/>
+<rect x="815" y="521" width="13" height="13" fill="#7FA9D3"/>
+<rect x="830" y="521" width="13" height="13" fill="#E3E6EA"/>
+<rect x="845" y="521" width="13" height="13" fill="#E3E6EA"/>
+<rect x="860" y="521" width="13" height="13" fill="#7FA9D3"/>
+<rect x="800" y="536" width="13" height="13" fill="#7FA9D3"/>
+<rect x="815" y="536" width="13" height="13" fill="#C0392B"/>
+<rect x="830" y="536" width="13" height="13" fill="#E3E6EA"/>
+<rect x="845" y="536" width="13" height="13" fill="#E3E6EA"/>
+<rect x="860" y="536" width="13" height="13" fill="#7FA9D3"/>
+<rect x="800" y="551" width="13" height="13" fill="#7FA9D3"/>
+<rect x="815" y="551" width="13" height="13" fill="#7FA9D3"/>
+<rect x="830" y="551" width="13" height="13" fill="#7FA9D3"/>
+<rect x="845" y="551" width="13" height="13" fill="#7FA9D3"/>
+<rect x="860" y="551" width="13" height="13" fill="#7FA9D3"/>
+<rect x="800" y="566" width="13" height="13" fill="#7FA9D3"/>
+<rect x="815" y="566" width="13" height="13" fill="#7FA9D3"/>
+<rect x="830" y="566" width="13" height="13" fill="#7FA9D3"/>
+<rect x="845" y="566" width="13" height="13" fill="#7FA9D3"/>
+<rect x="860" y="566" width="13" height="13" fill="#7FA9D3"/>
+<path d="M890.0 542.0L924.0 542.0" fill="none" stroke="#1D5B9B" stroke-width="2.4" marker-end="url(#down)"/>
+<path d="M944.0 508.9L945.5 509.5L947.1 510.1L948.6 510.7L950.2 511.3L951.8 511.9L953.3 512.5L954.9 513.1L956.4 513.7L958.0 514.3L959.5 515.0L961.0 515.6L962.6 516.2L964.1 516.8L965.7 517.4L967.2 518.0L968.8 518.7L970.4 519.3L971.9 519.9L973.5 520.6L975.0 521.2L976.5 521.8L978.1 522.5L979.6 523.2L981.2 523.8L982.8 524.5L984.3 525.2L985.9 525.9L987.4 526.7L989.0 527.4L990.5 528.2L992.0 529.0L993.6 529.8L995.1 530.6L996.7 531.5L998.2 532.5L999.8 533.6L1001.4 534.7L1002.9 536.1L1004.5 537.9L1006.0 542.0L1007.5 537.9L1009.1 536.1L1010.6 534.7L1012.2 533.6L1013.8 532.5L1015.3 531.5L1016.9 530.6L1018.4 529.8L1020.0 529.0L1021.5 528.2L1023.0 527.4" fill="none" stroke="#1D5B9B" stroke-width="2.4"/>
+<path d="M1038.5 520.6L1040.1 519.9L1041.7 519.3L1043.2 518.7L1044.8 518.0L1046.3 517.4L1047.8 516.8L1049.4 516.2L1051.0 515.6L1052.5 515.0L1054.0 514.3L1055.6 513.7L1057.2 513.1L1058.7 512.5L1060.2 511.9L1061.8 511.3L1063.3 510.7L1064.9 510.1L1066.5 509.5L1068.0 508.9" fill="none" stroke="#1D5B9B" stroke-width="2.4"/>
+<path d="M944.0 575.1L945.5 574.5L947.1 573.9L948.6 573.3L950.2 572.7L951.8 572.1L953.3 571.5L954.9 570.9L956.4 570.3L958.0 569.7L959.5 569.0L961.0 568.4L962.6 567.8L964.1 567.2L965.7 566.6L967.2 566.0L968.8 565.3L970.4 564.7L971.9 564.1L973.5 563.4L975.0 562.8L976.5 562.2L978.1 561.5L979.6 560.8L981.2 560.2L982.8 559.5L984.3 558.8L985.9 558.1L987.4 557.3L989.0 556.6L990.5 555.8L992.0 555.0L993.6 554.2L995.1 553.4L996.7 552.5L998.2 551.5L999.8 550.4L1001.4 549.3L1002.9 547.9L1004.5 546.1L1006.0 542.0L1007.5 546.1L1009.1 547.9L1010.6 549.3L1012.2 550.4L1013.8 551.5L1015.3 552.5L1016.9 553.4L1018.4 554.2L1020.0 555.0L1021.5 555.8L1023.0 556.6" fill="none" stroke="#C0392B" stroke-width="2.4"/>
+<path d="M1038.5 563.4L1040.1 564.1L1041.7 564.7L1043.2 565.3L1044.8 566.0L1046.3 566.6L1047.8 567.2L1049.4 567.8L1051.0 568.4L1052.5 569.0L1054.0 569.7L1055.6 570.3L1057.2 570.9L1058.7 571.5L1060.2 572.1L1061.8 572.7L1063.3 573.3L1064.9 573.9L1066.5 574.5L1068.0 575.1" fill="none" stroke="#C0392B" stroke-width="2.4"/>
+<path d="M938.0 504.0L938.0 581.0L1074.0 581.0" fill="none" stroke="#59636E" stroke-width="1.2"/>
+<path d="M1130.0 542.0L1160.0 542.0L1160.0 42.0L1132.0 42.0" fill="none" stroke="#C0392B" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#up)"/>
+<text x="0" y="0" font-size="16" fill="#C0392B" text-anchor="middle" letter-spacing="1.2" transform="translate(1184 292) rotate(-90)">从笔记、代码与数据读回课题状态</text>
+</svg>

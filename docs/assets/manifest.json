@@ -3,25 +3,77 @@
   "source": "scripts/render_overview.py",
   "seed": null,
   "read_external_data": false,
-  "method": "Analytical scalar field and two polynomial branches; explicitly constructed coverage matrix.",
+  "method": {
+    "overview_a": "Closed-form interference of a tilted plane wave with two opposite unit vortices, and its y = 0 cut with analytic fringe bounds.",
+    "overview_b": "Exact eigenvalues of a 2x2 non-Hermitian Hamiltonian at the exceptional point, with a deliberately unsampled interval.",
+    "overview_c": "Explicitly constructed scan states on the grid that panel b samples, drawn without interpolation.",
+    "hero": "Exact confocal contours of Re E and Im E for E^2 = (kx + i gamma)^2 + ky^2.",
+    "architecture": "Hand-composed conceptual diagram of public repositories."
+  },
+  "scan": {
+    "scan_points": 175,
+    "missing": 16,
+    "conflicting": 5,
+    "panel_b_missing": 4
+  },
   "not_a_claim": "Not Maxwell simulation, unpublished research, tracking-algorithm output, or performance benchmark.",
   "versions": {
-    "numpy": "1.26.4",
-    "matplotlib": "3.10.0"
+    "numpy": "2.1.2",
+    "matplotlib": "3.9.2"
   },
   "canvas": {
-    "width_px": 1600,
-    "height_px": 1200,
-    "aspect": "4:3"
+    "portfolio-overview": {
+      "width_px": 2400,
+      "height_px": 1500,
+      "aspect": "8:5"
+    },
+    "hero": {
+      "viewBox": "0 0 1200 280"
+    },
+    "architecture": {
+      "viewBox": "0 0 1200 600"
+    }
   },
   "assets": [
     {
+      "path": "docs/assets/architecture-dark.svg",
+      "sha256": "9faa27acd042e7c1287114c4d152a2592e43c15be5378a72ea7ad1a1a95a1aaa"
+    },
+    {
+      "path": "docs/assets/architecture-light.svg",
+      "sha256": "af397fe590a4597c56d68eac350aa3e71c73102ed7fe9ac0a57890aed37a7d04"
+    },
+    {
+      "path": "docs/assets/architecture-zh-dark.svg",
+      "sha256": "ecb0b08238e7034ad143fa47de0481b87e94e5be4e154572d3bbf7b866fa12e1"
+    },
+    {
+      "path": "docs/assets/architecture-zh-light.svg",
+      "sha256": "698b58eda62f32cadd0fca888795c7cbc4b602694f96457bf87ce13c4340b0c9"
+    },
+    {
+      "path": "docs/assets/hero-dark.svg",
+      "sha256": "4ebb5804405f0f3cb3c4115a6eda8616f503cc6678e62509f6621da5cf8a5a3f"
+    },
+    {
+      "path": "docs/assets/hero-light.svg",
+      "sha256": "1a19f9fc1805061a8200a1f6aaabf94a60bce8eaf466ffff7aedbd065b537f99"
+    },
+    {
+      "path": "docs/assets/hero-zh-dark.svg",
+      "sha256": "7413798e97d5a74e919cc4cb04a5ffc79134e756b6af200e3a1c6487be5a6ba3"
+    },
+    {
+      "path": "docs/assets/hero-zh-light.svg",
+      "sha256": "2e011f3ab9f404e6d16f94c1d33ad78035385d566684350affa24ad61db2e527"
+    },
+    {
       "path": "docs/assets/portfolio-overview.png",
-      "sha256": "c72764ec6f99e80578f6e488284d65ffad9388a92348cd3557829c5f1cd745e6"
+      "sha256": "854c2061a6d11f2f9cdfed0134c12ba6d668008201c00c8581650b50c7b22bb7"
     },
     {
       "path": "docs/assets/portfolio-overview.svg",
-      "sha256": "3cc3cb03f2dd897d1a39bf63fa367c6532ed97c13f3138ee090ef36d53046831"
+      "sha256": "4112236aeb4c0d02389544e146bb177da5e7cf5d2a311dfb0c6f0b7b6542d947"
     }
   ]
 }

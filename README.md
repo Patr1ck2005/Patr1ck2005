@@ -1,48 +1,122 @@
-# Keren Wang (王柯人)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg">
+  <img src="docs/assets/hero-light.svg" width="100%" alt="Keren Wang (王柯人). Non-Hermitian nanophotonics and AI-native research infrastructure. Sole first-author PRL accepted, 10 published papers plus 1 accepted, 7 under review, SCU Physics 2027, incoming Ph.D.">
+</picture>
 
-[中文](README.zh-CN.md) · [Website](https://my1ab.fyi/en) · [Google Scholar](https://scholar.google.com/citations?user=JcM2vQ4AAAAJ&hl=en) · [Visual Guide](docs/visual-guide.md) · [Downloads](docs/downloads.md) · [All Repositories](https://github.com/Patr1ck2005?tab=repositories)
+<p align="center">
+  <a href="README.zh-CN.md">中文</a> ·
+  <a href="https://my1ab.fyi/en">Website</a> ·
+  <a href="https://scholar.google.com/citations?user=JcM2vQ4AAAAJ&hl=en">Google Scholar</a> ·
+  <a href="docs/visual-guide.md">Visual guide</a> ·
+  <a href="docs/downloads.md">Downloads</a> ·
+  <a href="https://github.com/Patr1ck2005?tab=repositories">All repositories</a>
+</p>
 
-Physics undergraduate (Sichuan University, Class of 2027) working at the intersection of **non-Hermitian nanophotonics** and **AI-native scientific research infrastructure**.
+Physics undergraduate (Sichuan University, Class of 2027, incoming Ph.D.) working at the intersection of **non-Hermitian nanophotonics** and **AI-native scientific research infrastructure**.
 
-- **Photonics Research**: 10 published journal papers + 1 accepted **Physical Review Letters** (sole first author, LS20692), with 6 first/co-first-author works across *PRL*, *Nature Communications*, *Opto-Electronic Advances* (Cover), *Laser & Photonics Reviews*, *Nano Letters*, and *ACS Photonics* (plus 7 manuscripts under review).
-- **AI for Science & Research Infrastructure**: Building reproducible infrastructure connecting LLMs, multi-machine compute scheduling, explicit epistemic state tracking, and full-wave physics verification.
+**Photonics research.** 10 published journal papers and 1 accepted **Physical Review Letters** (sole first author, LS20692). 6 first or co-first-author works span *PRL*, *Nature Communications*, *Opto-Electronic Advances* (Cover), *Laser & Photonics Reviews*, *Nano Letters* and *ACS Photonics*. 7 more manuscripts are under review.
 
----
+**Research infrastructure and visualization.** I decouple computational physics into "quantities × parameter spaces", design lab compute sharing that leaves owners in control, codify journal-grade visualization principles, and explore agent-readable specs as a new way to publish research tools.
 
-## Featured Work
+<sub>The header is an exact result. For E² = (k<sub>x</sub> + iγ)² + k<sub>y</sub>², contours of Re E are ellipses (blue) and contours of Im E are hyperbolas (red). Both families share the two exceptional points as foci.</sub>
 
-### 1. AI-Native Research Infrastructure
-| Repository | Focus |
-|---|---|
-| [research-state](https://github.com/Patr1ck2005/research-state) | Agent-readable specification for tracking multi-topic research with explicit epistemic status (`author intent`, `verified data`, `agent inference`, `unverified`) and a 5-lens [live Research Atlas demo](https://patr1ck2005.github.io/research-state/demo/). |
-| [rcn](https://github.com/Patr1ck2005/rcn) | **Research Compute Network**: multi-machine compute scheduling, fault recovery, traceable run manifests, and an owner-controlled member client for scientific jobs. |
+## Featured work
 
-### 2. Photonics & Scientific Computing Toolchain
-| Repository | Focus |
-|---|---|
-| [eigenmode-analysis](https://github.com/Patr1ck2005/eigenmode-analysis) | Schema-neutral eigenmode path/grid tracking, candidate grouping, polarization analysis, and diagnostics. |
-| [plot-foundation](https://github.com/Patr1ck2005/plot-foundation) & [plot-workflows](https://github.com/Patr1ck2005/plot-workflows) | Reusable publication-grade scientific plotting primitives and analysis-to-figure workflows (bands, Q-factors, polarization, multi-slice views). |
-| [campaign-data](https://github.com/Patr1ck2005/campaign-data) | Inspection, coverage auditing, conflict detection, and merging for parameter-scan datasets. |
-| [gds-layout-kit](https://github.com/Patr1ck2005/gds-layout-kit) & [MyOptics](https://github.com/Patr1ck2005/MyOptics) | Parameterized GDS layout generation/inspection for photonic devices and numerical wave-optics propagation utilities. |
+<table>
+<tr>
+<td width="54%">
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Patr1ck2005/research-state/main/docs/images/terrain-dark.png">
+  <img src="https://raw.githubusercontent.com/Patr1ck2005/research-state/main/docs/images/terrain-light.png" width="100%" alt="Research Atlas demo showing fictional topics as a terrain of research fields">
+</picture>
 
-## Architecture of the Research Stack
+</td>
+<td width="46%" valign="top">
 
-```mermaid
-flowchart LR
-    A[Physics Problem & Hypotheses] --> B[research-state: epistemic tracking]
-    B --> C[rcn: multi-machine compute scheduling]
-    C --> D[campaign-data & eigenmode-analysis]
-    D --> E[plot-foundation / plot-workflows]
-    E --> F[Verified Figures & Papers]
-```
+<h3><a href="https://github.com/Patr1ck2005/research-state">research-state</a></h3>
+<p>Two parallel focuses.</p>
+<p><strong>See dozens of topics at once.</strong> A Research Atlas with five lenses, progressive disclosure, a short-brief inbox and change playback.</p>
+<p><strong>Publish the spec, not the software.</strong> An experiment in AI-era publishing. The repository ships agent-readable specs, and each user's agent grows a customized tool on local data.</p>
+<p><a href="https://patr1ck2005.github.io/research-state/demo/"><strong>Open the live demo</strong></a> (all topics fictional)</p>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="54%" valign="top">
+
+<h3><a href="https://github.com/Patr1ck2005/rcn">rcn</a></h3>
+<p><strong>Research Compute Network.</strong> Mutual compute sharing for research groups, with every machine under its owner's control.</p>
+<p>Lab members pool idle PCs, set explicit budgets, and pause or drain when they choose. Runs leave traceable manifests and recover from faults. A personal Agent CLI is included.</p>
+<p>Scientific definitions stay with the source projects.</p>
+
+</td>
+<td width="46%">
+
+<a href="https://github.com/Patr1ck2005/rcn"><img src="https://github.com/Patr1ck2005/rcn/releases/download/v0.15.0-alpha.1/rcn-overview-demo.png" width="100%" alt="RCN console overview with synthetic demo machines and jobs"></a>
+
+</td>
+</tr>
+</table>
+
+### Visualization methodology and photonics toolchain
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Patr1ck2005/plot-foundation">plot-foundation</a> + <a href="https://github.com/Patr1ck2005/plot-workflows">plot-workflows</a></h3>
+<a href="https://github.com/Patr1ck2005/plot-workflows"><img src="https://raw.githubusercontent.com/Patr1ck2005/plot-workflows/main/docs/assets/showcase/hero.png" width="100%" alt="Synthetic band, Q and polarization panels sharing one parameter path"></a>
+<p><strong>A complete journal-grade visualization philosophy, as code.</strong> Intrinsic data space is separated from its views, with no deceptive display interpolation. Color follows physics. Layouts are compact, asymmetric and rendered at final column width. Labels sit frameless on the curves, beside structure thumbnails and cross-panel linked views.</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Patr1ck2005/campaign-data">campaign-data</a> + <a href="https://github.com/Patr1ck2005/eigenmode-analysis">eigenmode-analysis</a></h3>
+<a href="https://github.com/Patr1ck2005/eigenmode-analysis"><img src="https://raw.githubusercontent.com/Patr1ck2005/eigenmode-analysis/public-release/docs/assets/showcase/hero.png" width="100%" alt="Synthetic eigenmode candidates before and after tracking, with missing samples left missing"></a>
+<p><strong>Built for irregular exploratory scans.</strong> <code>campaign-data</code> audits sweep coverage and mesh conflicts, read-only and with zero dependencies. <code>eigenmode-analysis</code> offers schema-neutral eigenmode tracking along paths and graphs, and explicitly preserves missing observations.</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Patr1ck2005/MyOptics">MyOptics</a></h3>
+<a href="https://github.com/Patr1ck2005/MyOptics"><img src="https://raw.githubusercontent.com/Patr1ck2005/MyOptics/main/docs/showcase/gaussian-propagation.png" width="100%" alt="Synthetic Gaussian beam propagation computed with MyOptics"></a>
+<p><strong>GPU Fourier optics on CUDA/CuPy.</strong> Scalar Fresnel and exact angular-spectrum propagation, vector Richards–Wolf focusing, and multilayer TMM.</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/Patr1ck2005/gds-layout-kit">gds-layout-kit</a></h3>
+<a href="https://github.com/Patr1ck2005/gds-layout-kit"><img src="https://raw.githubusercontent.com/Patr1ck2005/gds-layout-kit/main/docs/showcase/layout-overview.png" width="100%" alt="Parametric rings, pads and alignment marks rendered from an exported GDS file"></a>
+<p><strong>Parametric GDSII with read-back checks.</strong> Exports are read back to compare bounds, area and polygon counts, with matching previews. This is distinct from foundry DRC.</p>
+
+</td>
+</tr>
+</table>
+
+## How the stack fits together
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/architecture-dark.svg">
+  <img src="docs/assets/architecture-light.svg" width="100%" alt="Four layers. Panorama: research-state. Compute: rcn. Physics: MyOptics, gds-layout-kit, campaign-data and eigenmode-analysis. Figures: plot-foundation and plot-workflows.">
+</picture>
+
+<sub>Arrows show conceptual handoffs. Each public repository independently documents its own scope, license and verified examples.</sub>
 
 [How the tools fit together](docs/tools-overview.md) · [Three-minute captioned tour](docs/demo/research-tools-tour.mp4) · [Verified package downloads](docs/downloads.md)
 
-![Independently generated synthetic examples of optical fields, analytical branches and data coverage](docs/assets/portfolio-overview.png)
+## The plotting principles, applied
 
-*Synthetic numerical illustrations generated from the [included source](scripts/render_overview.py). These are mathematical examples, not unpublished research results or benchmarks. Each public repository independently documents its own scope, license, and verified examples.*
+![Three linked synthetic panels showing a vortex interference pattern, eigenvalue branches at an exceptional point and a scan coverage matrix](docs/assets/portfolio-overview.png)
+
+**a**, Two opposite optical vortices interfere with a tilted wave. The cut below passes through both cores, where fringe contrast vanishes. **b**, Eigenvalue branches of a 2×2 non-Hermitian model meet at an exceptional point. The unsampled interval stays open. **c**, The scan behind **b**, one flat cell per grid point, with missing samples and conflicting duplicates in plain sight.
+
+<sub>Synthetic numerical illustrations generated from the <a href="scripts/render_overview.py">included source</a>. These are mathematical examples, not unpublished research results or benchmarks.</sub>
 
 ---
 
